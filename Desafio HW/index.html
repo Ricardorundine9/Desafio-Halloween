@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Desafio Halloween</title>
+    <style>
+        .imagem-container {
+            position: relative;
+            width: 100px;
+
+        }
+
+        .imagem-container img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        .imagem-container img.segunda-imagem {
+            opacity: 0;
+        }
+
+        .imagem-container:hover img.primeira-imagem {
+            opacity: 0;
+        }
+
+        .imagem-container:hover img.segunda-imagem {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="color: rgb(72, 72, 128);">Passe o mouse aqui e veja uma imagem mais fofinha ainda...</h1>
+
+    <div class="imagem-container">
+        <img class="primeira-imagem" src="img/vista-passaro-animado-em-3d.jpg" style="width: 400px; height: auto;"
+            alt="Imagem 1">
+        <img class="segunda-imagem" src="img/personagem-assustador-de-tiro-medio-posando.jpg" width="400px"
+            height="auto" alt="Imagem 2">
+    </div>
+
+</body>
+
+</html>
